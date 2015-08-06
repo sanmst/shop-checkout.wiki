@@ -1,6 +1,6 @@
 [Problem Description](Problem Description)
 
-Problem Solution
+Solution
 
 Technologies Used
 

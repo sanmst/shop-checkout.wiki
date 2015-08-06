@@ -10,5 +10,15 @@ Step 2:
 * Implemented checks for empty and no items conditions
 * Added couple more tests to check if the baskets contain only apples or only oranges.
 
+To verify the solution:
+
+- Clone the repository
+- Import into intellij IDE
+- Open CheckoutTest.scala class
+- Right-click and select 'Run CheckoutTest' option
+
+The logic is implemented in Checkout.scala class and the entities are defined in FruitItem.scala
+
+
 
 
